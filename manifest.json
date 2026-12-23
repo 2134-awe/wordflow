@@ -1,0 +1,8 @@
+{
+  "name": "词流 WordFlow",
+  "short_name": "词流",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1c212b",
+  "theme_color": "#1c212b"
+}
